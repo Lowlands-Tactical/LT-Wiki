@@ -12,10 +12,12 @@ Het is belangrijk dat je Arma 3 met de juiste keybinds speelt. Aspiranten kunnen
 Wij raden aan om onderstaande keybinds (standaardtoetsen) te gebruiken. Zo kun je gemakkelijk geholpen worden wanneer er een storing optreedt.
 Een aantal keybinds moet gecontroleerd worden, een aantal gebind en een aantal verwijderd.
 
-### Teamspeak instellingen
+## Teamspeak instellingen
 
 Het heeft de voorkeur dat je op Teamspeak "Voice Activity Detection" gebruikt. Dit voorkomt extra ingewikkelde keybinds. Wanneer je teveel storend geluid op de achtergrond hebt, zul je Push-To-Talk moeten gebruiken (om niet onnodig vijanden te pullen).
 In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > Activation. Als je Push-To-Talk gebruikt, bind deze dan op Caps Lock.
+
+## Arma 3 Toetsinstellingen
 
 ### Infantery Movement
 
@@ -136,3 +138,17 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | Holster Weapon                 | Verwijderen! Leeg laten | ESC > Configure > Controls > Enhanced Movement Rework > Holster Weapon                     |
 
 Het verdere gebruik van ACE Medical (Basis EHBO), het gebruik van AT (Anti Tank) en het geavanceerd tekenen op de kaart (leiding) vind je onder de andere hoofdstukken.
+
+## Arma 3 Video instellingen
+
+Elk systeem draait natuurlijk anders. Onderstaande screenshots geven een beeld van instelingen die bij onze staf goed werkt, maar uiteraard ben je vrij om dit aan te passen.
+
+Enkele adviezen:
+
+- Hoge shadows vergen veel van je systeem. We adviseren dit om lager te zetten. 
+- Als je vaak als gunner in een voertuig speelt (zoals heli), adviseren we om de Visibility Settings 'Overall' en 'Object' hoog te zetten.
+- Tot slot adviseren we onder het tabblad AA & PP de 'Bloom' en 'Radial Blur' op 0 te zetten. Dit voorkomt heftige effect bij het schieten.
+
+![Afbeelding](img/1_3_toetsinstellingen/Videosettings1.png)
+
+![Afbeelding](img/1_3_toetsinstellingen/Videosettings2.png)
