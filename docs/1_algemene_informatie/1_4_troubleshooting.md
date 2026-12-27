@@ -67,6 +67,7 @@ Je bent vergeten een verplichte mod in te laden.
 **Oorzaken**
 - De TRE plugin is niet ingeschakeld in TeamSpeak
 - TeamSpeak was open tijdens installatie van TRE
+- De oude ACRE2 plugin staat nog aan. Spelers met ACRE2 en TRE horen elkaar niet
 - Je bent niet in de juiste TeamSpeak-channel met Recruit-rechten
 - Arma 3 of TeamSpeak is niet als Administrator gestart
 
@@ -74,7 +75,7 @@ Je bent vergeten een verplichte mod in te laden.
 - Sluit TeamSpeak en start Arma 3 via Stepoff met de modset aangevinkt. TRE zet de plugin dan zelf terug. Start daarna TeamSpeak
 - Start TeamSpeak en Arma 3 als Administrator
 - Zorg dat je de rol "Recruit" hebt in de juiste TeamSpeak channel
-- Controleer dat de plugin geactiveerd is: *Tools > Options > Addons > TRE*
+- Controleer dat de plugin geactiveerd is: *Tools > Options > Addons > TRE*. Zet ACRE2 daar uit
 
 ### Geen duidelijke foutmelding, maar je wordt uit de game gegooid
 

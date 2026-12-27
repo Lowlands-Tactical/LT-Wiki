@@ -27,6 +27,10 @@ Download `stepoff-windows-x86_64-setup.exe` van de [nieuwste release](https://gi
 
 Windows kan een SmartScreen-melding tonen, omdat de installer niet is ondertekend. Kies dan **Meer informatie > Toch uitvoeren**.
 
+Bij de eerste start zoekt Stepoff zelf je Arma 3-map. Staat er in het welkomstscherm **Arma 3 found**, dan zit je goed. Zo niet, klik dan op **Pick the Arma 3 folder** en wijs de map aan waarin `arma3_x64.exe` staat.
+
+Is er later een nieuwe versie van Stepoff, dan verschijnt onderin het venster een knop om bij te werken.
+
 ## Modset downloaden via Repository
 
 Klik in het welkomstscherm op **Add a repository**. Heb je dat scherm al gesloten, dan vind je dezelfde knop als **Add Repo** op het tabblad **Repositories**. Plak deze URL bij *Autoconfig URL*:
@@ -35,7 +39,9 @@ Klik in het welkomstscherm op **Add a repository**. Heb je dat scherm al geslote
 https://arma3sync.lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
 
-Bij *Download folder* zie je waar de mods komen te staan. Standaard is dat je Arma 3-map; met **Browse** kies je een andere. Klik daarna op **Add**.
+Bij *Download folder* kies je waar de mods komen te staan. Standaard is dat je Arma 3-map. We raden een aparte map aan op een schijf met genoeg ruimte, bijvoorbeeld `D:\Arma3Mods`. Klik op **Browse** om die te kiezen en daarna op **Add**. Stepoff doorzoekt deze map voortaan vanzelf.
+
+Wil je later een andere map? Zie [Mappen beheren](#mappen-beheren).
 
 ![Repository toevoegen](img/1_2_modset_installeren/img3.png)
 
@@ -117,7 +123,31 @@ De import neemt de groep **Lowlands Tactical - Moderne** over zoals die in Arma3
 2. Klik op **Modsets** en kies **Apply** bij **Lowlands Tactical - Moderne**.
 3. Sluit het venster en vink de nieuwe groep aan.
 
-Doe hetzelfde voor andere modsets die je hebt geïmporteerd, zoals die voor thema-operaties. Daarna ben je [klaar om te spelen](#klaar-om-te-spelen) en heb je Arma3Sync niet meer nodig.
+Doe hetzelfde voor andere modsets die je hebt geïmporteerd, zoals die voor thema-operaties.
+
+Gebruikte je nog ACRE2? Dat is vervangen door TRE. Zet ACRE2 in TeamSpeak uit en TRE aan via **Tools > Options > Addons**, anders hoor je de rest niet.
+
+Daarna ben je [klaar om te spelen](#klaar-om-te-spelen) en heb je Arma3Sync niet meer nodig.
+
+## Mappen beheren
+
+### Downloadmap verplaatsen
+
+Verplaats eerst zelf de `@`-mappen van de modset naar de nieuwe plek; Stepoff doet dat niet voor je. Klik daarna op het tabblad **Repositories** op de drie puntjes bij de repository, kies **Change download folder** en wijs de nieuwe map aan. Je addongroepen gaan automatisch mee.
+
+Stepoff controleert de nieuwe map meteen. Het herkent de verplaatste mods en downloadt alleen wat ontbreekt. Wil het alles opnieuw downloaden, dan klopt de gekozen map niet.
+
+### Andere mappen toevoegen
+
+Heb je mods buiten onze repositories, bijvoorbeeld om zelf te testen? Klik op het tabblad **Addon Options** op **Add** en kies de map waarin je `@`-mappen staan. Stepoff doorzoekt ook de submappen en toont de mods op het tabblad **Addons**.
+
+Selecteer een map in de lijst om hem uit te zetten met **Scan the selected folder**, of haal hem weg met de prullenbak. Je bestanden blijven dan gewoon staan. Mappen van een repository staan er vanzelf bij en kun je hier niet weghalen.
+
+## Launcherprofielen
+
+Speel je afwisselend met verschillende modsets, dan bespaart een profiel je het steeds omzetten van vinkjes. Elk profiel onthoudt zijn eigen addongroepen, server, spelersprofiel en opstartopties. Zo kun je er een maken voor gewone sessies en een voor thema-operaties.
+
+Klik onderin op **Launcher Profile**, kies **Manage profiles…** en klik op **New Profile**. Een nieuw profiel begint als kopie van je huidige instellingen. Daarna wissel je via dezelfde lijst.
 
 ## DLC's toevoegen
 
