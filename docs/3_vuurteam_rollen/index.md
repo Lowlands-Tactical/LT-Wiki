@@ -36,4 +36,12 @@ Gespecialiseerde rollen binnen het vuurteam — elk met eigen uitrusting, verant
 
     [:octicons-arrow-right-24: Lees meer](3_4_medic.md)
 
+-   :material-crosshairs: **Designated Marksman (DMR)**
+
+    ---
+
+    Precisievuur en observatie als onderdeel van het vuurteam.
+
+    [:octicons-arrow-right-24: Lees meer](3_5_dmr.md)
+
 </div>

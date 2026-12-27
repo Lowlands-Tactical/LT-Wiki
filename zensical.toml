@@ -34,6 +34,7 @@ nav = [
     {"Grenadier" = "3_vuurteam_rollen/3_2_grenadier.md"},
     {"Anti Tank" = "3_vuurteam_rollen/3_3_anti_tank.md"},
     {"Medic" = "3_vuurteam_rollen/3_4_medic.md"},
+    {"Designated Marksman (DMR)" = "3_vuurteam_rollen/3_5_dmr.md"},
   ]},
   {"Voertuigen" = [
     "4_voertuigen/index.md",
