@@ -3,140 +3,142 @@ layout: doc
 title: 1.2. Modset Installeren
 author: "Brainless_Ben"
 date_created: "26-08-2025"
-date_updated: "05-04-2026"
-updated_by: "R.Hoods"
+date_updated: "27-12-2026"
+updated_by: "Pek"
 ---
 # 1.2. Modset Installeren
 
-Welkom bij de installatiehandleiding voor de Lowlands Tactical modset. Volg de onderstaande stappen zorgvuldig om je voor te bereiden op onze Arma 3-sessies.
+Bij Lowlands Tactical speel je met onze eigen modset. Die download en start je met **Stepoff**, de vervanger van Arma3Sync. Op deze pagina lees je hoe je alles klaarzet voor je eerste sessie.
+
+!!! info "Gebruik je nu nog Arma3Sync?"
+    Installeer Stepoff en ga daarna direct naar [Overstappen van Arma3Sync](#overstappen-van-arma3sync). Je mods hoef je niet opnieuw te downloaden.
 
 ## Benodigdheden
 
-!!! warning "Voordat je begint, zorg ervoor dat je het volgende hebt:"
-    - Een legale en werkende versie van Arma 3.
-    - De volgende DLC's: APEX, Contact, Western Sahara, Global Mobilization, *Optioneel maar aanbevolen:* S.O.G. Prairie Fire
-    - Een werkende headset.
-    - Een Discord-account en toegang tot onze server.
+Je hebt Arma 3 op Steam nodig, een werkende headset en toegang tot onze Discord. Installeer ook [TeamSpeak (64-bit)](https://www.teamspeak.com/en/downloads/?product=ts3#ts3client), want daar loopt de spraak via.
 
-## Voorbereiding
+Zorg daarnaast dat deze DLC's in Steam zijn geïnstalleerd: **APEX, Contact, Western Sahara, Global Mobilization** en **Expeditionary Forces**. S.O.G. Prairie Fire is optioneel, maar aanbevolen.
 
-Voor je begint: 
+De modset is ongeveer 75 GB, dus plan wat tijd in en controleer of je genoeg schijfruimte hebt.
 
-- Plan tijd in, de modset is ± 58 GB.
-- Zorg dat je deze software hebt geïnstalleerd:
-  - [TeamSpeak (64-bit)](https://www.teamspeak.com/en/downloads/?product=ts3#ts3client)
-  - [Java (laatste versie)](https://java.com/getjava)
-  - [Arma3Sync 1.7.107](https://arma3sync.lowtac.nl/Wiki/arma3sync-installer-1-7-107.exe)
+## Stepoff installeren
 
-!!! warning "Let op!"
-    Wij gebruiken **geen** Steam Workshop-mods. Alleen onze eigen modset werkt met onze server.
+Download `stepoff-windows-x86_64-setup.exe` van de [nieuwste release](https://github.com/Pekururu/Stepoff/releases/latest) en start het bestand. Je hebt versie **0.2.4** of nieuwer nodig, maar geen administratorrechten.
 
-## Arma3Sync instellen
-
-**Start Arma3Sync op**
-
-- Bij eerste opstart: wijs de juiste `arma3.exe` of `arma3_x64.exe` aan.
-- Vermijd `arma3battleye`, `arma3launcher`, of `arma3server`.
-
-![Hallo daar!](img/1_2_modset_installeren/img1.jpg)
-
-**Controleer installatielocatie**
-- Ga naar **Addons Options**.
-- Controleer of het pad naar je Arma 3-installatie klopt.
-
-![Afbeelding](img/1_2_modset_installeren/img2.jpg)
-
-**Launcher-opties configureren**
-Ga naar het tabblad **Launcher Options** en vink deze aan:
-
-| Optie              | Effect                                                |
-|--------------------|-------------------------------------------------------|
-| No Pause           | Arma blijft draaien bij Alt+Tab                       |
-| No Splash Screen   | Slaat splash screens over                             |
-| Default World Empty| Geen map in hoofdmenu → snellere laadtijd             |
-
-![Afbeelding](img/1_2_modset_installeren/img3.jpg)
+Windows kan een SmartScreen-melding tonen, omdat de installer niet is ondertekend. Kies dan **Meer informatie > Toch uitvoeren**.
 
 ## Modset downloaden via Repository
 
-1. Ga naar tab **Repositories**.
-2. Klik op het blauwe plusje (+).
-3. Voeg deze URL toe bij *Public auto-config url*: 
+Klik in het welkomstscherm op **Add a repository**. Heb je dat scherm al gesloten, dan vind je dezelfde knop als **Add Repo** op het tabblad **Repositories**. Plak deze URL bij *Autoconfig URL*:
 
 ```text
 https://arma3sync.lowtac.nl/a3s-Repos/Moderne/autoconfig
 ```
 
+Bij *Download folder* zie je waar de mods komen te staan. Standaard is dat je Arma 3-map; met **Browse** kies je een andere. Klik daarna op **Add**.
 
-4. Klik op **Import**, dan **OK**.
+![Repository toevoegen](img/1_2_modset_installeren/img3.png)
 
-![Afbeelding](img/1_2_modset_installeren/img4.jpg)
+Ga nu naar **Repositories** en klik op **Check for Updates**. Stepoff kijkt wat je nog mist en toont daarna de knop **Download Update**. Klik daarop om de download te starten.
 
-**Verbind met de repository**
-- Klik op **Connect to Repository**.
+![Repository met een beschikbare download](img/1_2_modset_installeren/img4.png)
 
-![Afbeelding](img/1_2_modset_installeren/img5.jpg)
-
-**Verhoog je downloadsnelheid**
-- Klik op de grote settingsknop.
-- Zet **Maximum number of connections** op **10**.
-
-![Afbeelding](img/1_2_modset_installeren/img6.jpg)
-
-**Mods verifiëren en downloaden**
-1. Klik op de groene **V** om bestaande mods te controleren.
-2. Klik op **Select All**.
-3. Start de download.
-
-![Afbeelding](img/1_2_modset_installeren/img7.jpg)
-
-> ☕ Tijd voor koffie! Dit kan een tijd duren.
+> ☕ Tijd voor koffie! Je kunt de download tussendoor pauzeren met **Pause**.
 
 ## Addongroep toevoegen
 
-### Voeg de modset toe
-1. Ga naar **Addons** tab.
-2. Klik op de blauwe plus onder **Modsets**.
-3. Kies **Lowlands Tactical - Moderne**, klik op **OK**.
+Een addongroep bepaalt welke mods Arma laadt. Klik op het tabblad **Addons** op **Modsets** en kies **Apply** bij **Lowlands Tactical - Moderne**. Sluit het venster en vink de nieuwe groep aan onder **Addon Groups**.
 
-![Afbeelding](img/1_2_modset_installeren/img8.jpg)
+![Modset toepassen](img/1_2_modset_installeren/img5.png)
 
-### Standaardmenu herstellen
-- Bij het opstarten kan het hoofdmenu in DLC-stijl staan.
-- Ga naar **Options > Standaard Main Menu** en **Standaard Multiplayer Menu**.
+Links zie je misschien ook mods uit de Steam Workshop staan. Die gebruiken wij **niet**: alleen onze eigen modset werkt op onze server. Laat ze dus uit je groep.
 
 ## Server toevoegen (optioneel)
 
-1. Ga naar het tabblad **Online**.
-2. Klik op het blauwe plusje (+).
-3. Vul de servergegevens in:
+Voeg onze server toe om direct vanuit Stepoff te joinen. Klik op het tabblad **Online** op **Add Server**, neem deze gegevens over en klik op **Save**.
 
-| Veld                | Waarde                 |
-|---------------------|------------------------|
-| Description         | Lowlands Tactical      |
-| IP Address          | arma3.lowtac.nl        |
-| Port                | 2302                   |
-| Password            | Discord Helpdesk       |
-| Join with Modset    | ❌ Laat leeg           |
+| Veld     | Waarde                         |
+|----------|--------------------------------|
+| Name     | Lowlands Tactical              |
+| Address  | arma3.lowtac.nl                |
+| Port     | 2302                           |
+| Password | Staat in de Helpdesk op Discord |
 
-![Afbeelding](img/1_2_modset_installeren/img9.png)
+![Server toevoegen](img/1_2_modset_installeren/img8.png)
 
-4. Ga terug naar **Addons** en selecteer de modset onderaan om alles in één keer te laden.
+## Opstartopties
+
+Op het tabblad **Launcher Options** raden we drie opties aan. Met **No Pause** blijft Arma draaien als je Alt+Tab gebruikt. **No Splash Screen** en **Default World Empty** zorgen dat het spel sneller opstart.
+
+Je kiest hier ook hoe Arma op je scherm staat: **Fullscreen**, **Borderless Window** (handig met meerdere schermen) of **Windowed Mode**. Vink je niets aan, dan blijft de instelling uit het spel gelden.
+
+![De opties op het tabblad Launcher Options; de vinkjes zijn een voorbeeld](img/1_2_modset_installeren/img7.png)
 
 ## Klaar om te spelen
 
-Zorg dat bij het opstarten van Arma 3 de juiste opties zijn aangevinkt.
+Controleer of de juiste addongroep is aangevinkt, kies onderin bij **Join Server** onze server en klik op **Start Game**.
 
-![Afbeelding](img/1_2_modset_installeren/img10.jpg)
+Kijk voor elke sessie even bij **Repositories** of er een update is. Stepoff doet dit zelf bij het opstarten als je **Auto-check repos on startup** aanzet in **Launcher Options**.
+
+Start Arma met een hoofdmenu in DLC-stijl? Kies dan in het spel onder **Options** voor **Standaard Main Menu** en **Standaard Multiplayer Menu**.
+
+## Overstappen van Arma3Sync
+
+Stepoff neemt je repositories, servers, addongroepen, profielen en opstartopties over uit Arma3Sync. Het gebruikt de mods die al op je schijf staan. Aan Arma3Sync zelf verandert niets.
+
+De overstap bestaat uit drie delen: importeren, je mods controleren en de modset vernieuwen. Sla dat laatste niet over.
+
+### Importeren
+
+Sluit Arma3Sync, zodat je laatste wijzigingen zijn opgeslagen. Start daarna Stepoff en klik op **Import** bij *Coming from Arma3Sync?* Heb je het welkomstscherm al gesloten, klik dan rechtsboven op de moersleutel en kies **Import from Arma3Sync**.
+
+![Welkomstscherm met de knop Import](img/1_2_modset_installeren/img1.png)
+
+Stepoff laat zien wat het heeft gevonden. Klopt dat, klik dan nogmaals op **Import**. Wordt Arma3Sync niet gevonden, wijs dan met **Pick a Folder** de map aan waarin het staat.
+
+![Overzicht van wat er wordt geïmporteerd, met voorbeeldnamen](img/1_2_modset_installeren/img2.png)
+
+Na afloop zie je wat er is toegevoegd. Kon iets niet mee, dan staat de reden erbij.
+
+### Je mods controleren
+
+Ga naar **Repositories** en klik bij **LT Moderne Repo** op **Check for Updates**. Stepoff vergelijkt je bestanden met de repository, wat de eerste keer even duurt. Verschijnt daarna **Download Update**, klik er dan op. Alleen wat ontbreekt of veranderd is, wordt gedownload.
+
+!!! warning "Wil Stepoff de hele modset (± 75 GB) downloaden?"
+    Klik dan nog **niet** op **Download Update**, want Stepoff kijkt waarschijnlijk in de verkeerde map. Klik op de drie puntjes bij de repository, kies **Change download folder** en wijs de map aan waarin je `@LT_...`-mods al staan. Klik daarna opnieuw op **Check for Updates**.
+
+Een update verwijdert ook bestanden die niet meer in de repository staan. Bewaar dus geen eigen bestanden in de `@LT_...`-mappen.
+
+### De modset vernieuwen (verplicht)
+
+De import neemt de groep **Lowlands Tactical - Moderne** over zoals die in Arma3Sync stond. Dat is de **oude** modset, waarmee je de verkeerde mods laadt. Vervang hem daarom door de nieuwe:
+
+1. Klik op het tabblad **Addons** met de rechtermuisknop op de oude groep, kies **Delete** en bevestig met **Remove**. Je mods blijven gewoon op je schijf staan.
+2. Klik op **Modsets** en kies **Apply** bij **Lowlands Tactical - Moderne**.
+3. Sluit het venster en vink de nieuwe groep aan.
+
+Doe hetzelfde voor andere modsets die je hebt geïmporteerd, zoals die voor thema-operaties. Daarna ben je [klaar om te spelen](#klaar-om-te-spelen) en heb je Arma3Sync niet meer nodig.
+
+## DLC's toevoegen
+
+Global Mobilization, Western Sahara en Expeditionary Forces zitten al in onze modset. Je hoeft dus alleen iets te doen als je een andere DLC wilt laden, bijvoorbeeld voor een thema-operatie.
+
+In Arma3Sync moest je een DLC eerst met de knop linksonder aan de lijst toevoegen. In Stepoff staan ze er altijd, in de map **DLC** bovenaan. Maak met **New Group** een eigen groep, sleep de DLC erheen en vink de groep aan. Is een DLC grijs, installeer hem dan eerst in Steam en klik op **Refresh**.
+
+![Een DLC naar een groep slepen](img/1_2_modset_installeren/img6.png)
+
+Zet extra DLC's niet in de groep van onze modset. Die groep wordt overschreven zodra je de modset opnieuw ophaalt.
 
 ## Thema-repositories
 
-Soms gebruiken we extra modsets voor thema-operaties.
+Voor thema-operaties gebruiken we soms een andere modset. De autoconfig-URL's daarvan staan op Discord, in de Helpdesk onder *Repo's*. Voeg ze toe zoals bij [Modset downloaden via Repository](#modset-downloaden-via-repository) en vink alleen de groepen aan die je voor de sessie nodig hebt.
 
-### Overige Modsets
+## Problemen oplossen
 
-!!! info "Sessies en aanwezigheid"
-    * Er zijn merdere modsets die we beheren.
-    * Deze staan op discord "Helpdesk >> Repo's".
-    * Herhaal de stappen vanaf "Modset downloaden via Repository"
-    * Bij Public autoconfig kan je dan de regels kopieeren van discord.
+**Een mod of DLC staat op Missing.** Een mod haal je binnen via **Repositories > Check for Updates**. Een DLC installeer je in Steam, waarna je in Stepoff op **Refresh** klikt. Zonder de verplichte DLC's start het spel niet met onze modset.
+
+**Je ziet *The file list is out of date*.** De repository moet dan opnieuw worden opgebouwd. Meld het in de Helpdesk; zelf kun je hier niets aan doen.
+
+**Arma 3 wordt niet gevonden.** Wijs de map aan met **Browse** op het tabblad **Launcher Options**.
+
+Staat je probleem er niet bij, kijk dan bij [Troubleshooting](1_4_troubleshooting.md) of vraag het in de Helpdesk op Discord.

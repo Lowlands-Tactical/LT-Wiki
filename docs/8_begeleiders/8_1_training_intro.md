@@ -3,8 +3,8 @@ layout: doc
 title: 8.1. Intro
 author: "R.Hoods"
 date_created: "03-07-2026"
-date_updated: "11-11-2026"
-updated_by: "DM en R.Hoods"
+date_updated: "27-12-2026"
+updated_by: "Pek"
 ---
 # 8.1. Intro Begeleiders
 
@@ -54,7 +54,7 @@ Als de staf de eerste stappen heeft gedaan, dan neemt de begeleider het over:
 2. Meldt na het maken van een afspraak dit in het Discord kanaal: 'Begeleiders'. Hierdoor weet staf wanneer de server gebruikt wordt en kunnen anderen, waar nodig, aansluiten.
 3. Het downloaden van Mods is voor sommige recuits een lastige taak. Vraag daarom voor de introductie sessie bij de recruit of het downloaden van de mods lukt. Let op: Begeleiders kunnen gebruik maken van het kanaal ‘Begeleiding’ onder Teamspeak Backup in Discord om scherm te delen.
 4. Controleer of de modset goed is geïnstalleerd.
-5. Controleer of teamspeak goed is geïnstalleerd. Laat de ACRE2 plugin een keer aan en uitzetten.
+5. Controleer of teamspeak goed is geïnstalleerd. Laat de TRE plugin een keer aan en uitzetten.
 6. Nodig de aspirant uit op de server. Verwijs waar nodig naar de inloggegevens van de server uit de helpdesk FAQ op Discord.
 
 ??? info

@@ -3,15 +3,15 @@ layout: doc
 title: 2.4. Communicatie
 author: "R. Hoods"
 date_created: "26-08-2025"
-date_updated: "09-07-2026"
-updated_by: "DM en R.Hoods"
+date_updated: "27-12-2026"
+updated_by: "Pek"
 ---
 # 2.4. Communicatie
 
 ??? info
     In deze gids leer je over de verschillende soorten en manieren van communicatie. Communicatie is een essentieel onderdeel van de Arma sessies. Van elke speler wordt verwacht dat ze bekend zijn met deze training. Na het doornemen van deze gids en het volgen van de bijbehorende training heb je de volgende doelstellingen behaald. Daarnaast ontvang je een trainingsvinkje in de ledenlijst.
 
-    -	De cursist is bekend met Teamspeak en ACRE.
+    -	De cursist is bekend met Teamspeak en TRE.
 
     -	De cursist weet het verschil tussen direct voice en radiocommunicatie.
 
@@ -31,12 +31,12 @@ updated_by: "DM en R.Hoods"
     
     -	De cursist is bekend met het militair alfabet.
 
-## Teamspeak en ACRE 
+## Teamspeak en TRE 
 Tijdens de sessie, maar ook als we samen willen komen, maken we gebruik van de Teamspeak server. Hier zijn verschillende kanalen ingericht. Het is mogelijk om te wisselen van kanaal als je in kleine groepjes wilt gamen of iets wil bespreken. 
 
-Voor de Arma 3 sessie gebruiken we ACRE (Advanced Combat Radio Environment). Deze communicatietool zorgt voor Direct Voice en diverse radiomogelijkheden in het spel. ACRE is een plugin die aan- en uitgezet kan worden. Die doe in teamspeak via Tools > Options > Addons > ACRE2 > Enabled/Disabled. 
+Voor de Arma 3 sessie gebruiken we TRE (Tactical Radio Environment). Deze communicatietool zorgt voor Direct Voice en diverse radiomogelijkheden in het spel. TRE is een plugin die aan- en uitgezet kan worden. Die doe in teamspeak via Tools > Options > Addons > TRE > Enabled/Disabled. 
 
-Het is gebruikelijk dat vóór 20.00 uur iedereen ACRE uit heeft staan. Daardoor kan iedereen elkaar horen, ook al ben je ver van elkaar in het spel. Het is belangrijk om ACRE weer aan te zetten als de sessie gaat beginnen. Hierdoor kun je gebruik maken van direct voice en radio en voorkom je errors.
+Het is gebruikelijk dat vóór 20.00 uur iedereen TRE uit heeft staan. Daardoor kan iedereen elkaar horen, ook al ben je ver van elkaar in het spel. Het is belangrijk om TRE weer aan te zetten als de sessie gaat beginnen. Hierdoor kun je gebruik maken van direct voice en radio en voorkom je errors.
 
 ## Direct voice 
 De 3D in-game audio tussen spelers noemen we ook wel direct voice. Dit is het 3D geluid om je heen wat je gebruikt om te communiceren. Als je wat zegt hoort de ander dit gelijk in het spel. Let erop dat vijanden dit ook gelijk horen. Hiermee kun je vijanden naar je toe trekken. Ook een kuchje of het gekraak van een chipszak kan dit veroorzaken. De vijand maakt geen onderscheid. 
