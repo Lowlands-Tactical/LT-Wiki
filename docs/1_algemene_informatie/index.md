@@ -16,7 +16,7 @@ Alles wat je nodig hebt om van start te gaan met Lowlands Tactical — van modse
 
     ---
 
-    Stap-voor-stap instructies om de volledige modset te installeren via Steam Workshop.
+    Stap-voor-stap instructies om de volledige modset te installeren met Stepoff, of over te stappen van Arma3Sync.
 
     [:octicons-arrow-right-24: Lees meer](1_2_modset_installeren.md)
 

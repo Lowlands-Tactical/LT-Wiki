@@ -3,15 +3,16 @@ layout: doc
 title: 1.4. Troubleshooting
 author: "Pek"
 date_created: "26-08-2025"
-date_updated: "05-04-2026"
-updated_by: "R.Hoods"
+date_updated: "27-12-2026"
+updated_by: "Pek"
 ---
 # 1.4. Troubleshooting
 
 Deze pagina helpt je bij het oplossen van veelvoorkomende problemen bij het opstarten van Arma 3 of het joinen van onze server.
 
 !!! info "Controleer altijd eerst of je:"
-    - De juiste modset gebruikt via onze ArmA3Sync repository
+    - In Stepoff de juiste modset hebt aangevinkt (tabblad **Addons**, onder **Addon Groups**)
+    - De laatste versie van de modset hebt (tabblad **Repositories > Check for Updates**)
     - TeamSpeak 3 hebt draaien met de ACRE2 plugin
     - Geen extra mods hebt geladen
     - Arma 3 zonder launch parameters zoals `--noLogs` start
@@ -31,9 +32,9 @@ Session lost / Wrong signature for file: @ace\addons\ace_medical.pbo
 - Je hebt een extra mod geladen die niet in onze modset zit
 
 **Oplossing**
-- Verwijder álle andere mods behalve die van onze repo
-- Werk je modset bij via ArmA3Sync
-- Gebruik géén Steam Workshop voor onze mods
+- Vink in Stepoff alleen de addongroep van onze modset aan. Haal het vinkje weg bij alle andere groepen
+- Werk je modset bij in Stepoff: **Repositories > Check for Updates** en daarna **Download Update**
+- Gebruik géén Steam Workshop voor onze mods. Stepoff toont je Workshop-mods wel in de lijst, maar laadt ze pas als je ze zelf in een groep zet
 
 ### Je mist een mod en krijgt een "Missing Module" fout
 
@@ -51,8 +52,9 @@ alive_main
 Je bent vergeten een verplichte mod in te laden.
 
 **Oplossing**
-- Start Arma 3 opnieuw met de correcte preset via ArmA3Sync
-- Controleer of alle mappen correct zijn gedownload in je modmap
+- Start Arma 3 opnieuw via Stepoff, met de juiste addongroep aangevinkt
+- Open de addongroep in Stepoff. Staat er iets in het rood met **Missing**? Download de update bij **Repositories**, of installeer de DLC in Steam
+- Nog steeds een probleem? Klik bij **Repositories** op de drie puntjes en kies **Verify all files**. Stepoff controleert dan alle bestanden opnieuw
 - Herstart indien nodig TeamSpeak + Arma 3
 
 ### ACRE2 werkt niet of je hoort/spreekt niks
@@ -69,7 +71,7 @@ Je bent vergeten een verplichte mod in te laden.
 - Arma 3 of TeamSpeak is niet als Administrator gestart
 
 **Oplossing**
-- Sluit TeamSpeak en herinstalleer ACRE2 via ArmA3Sync
+- Sluit TeamSpeak en start Arma 3 via Stepoff met de modset aangevinkt. ACRE2 zet de plugin dan zelf terug. Start daarna TeamSpeak
 - Start TeamSpeak en Arma 3 als Administrator
 - Zorg dat je de rol "Recruit" hebt in de juiste TeamSpeak channel
 - Controleer dat de plugin geactiveerd is: *Tools > Options > Addons > ACRE2*
