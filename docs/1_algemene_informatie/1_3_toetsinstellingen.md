@@ -128,7 +128,7 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | Zoom out                       | Shift + Ctrl + Page Down| ESC > Configure > Controls > Configure Addons > cTab > Zoom Out                            |
 | Switch S7 Android links/rechts | Shift + Ctrl + Home     | ESC > Configure > Controls > Configure Addons > cTab > Toggle Interface Position           |
 
-### Wapen Holsteren
+### Wapen Holsteren (dubbelingen verwijderen)
 | Functie                        | Standaardtoets          | Instellocatie                                                                              |
 |--------------------------------|-------------------------|--------------------------------------------------------------------------------------------|
 | Holster Weapon (Behouden!)     | 0                       | ESC > Configure > Controls > Configure Addons > ACE Weapons > Holster Weapon               |
