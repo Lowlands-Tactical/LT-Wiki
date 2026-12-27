@@ -144,6 +144,7 @@ Het verdere gebruik van ACE Medical (Basis EHBO), het gebruik van AT (Anti Tank)
 Elk systeem draait natuurlijk anders. Onderstaande screenshots geven een beeld van instelingen die bij onze staf goed werkt, maar uiteraard ben je vrij om dit aan te passen.
 
 Enkele adviezen:
+
 - Hoge shadows vergen veel van je systeem. We adviseren dit om lager te zetten. 
 - Als je vaak als gunner in een voertuig speelt (zoals heli), adviseren we om de Visibility Settings 'Overall' en 'Object' hoog te zetten.
 - Tot slot adviseren we onder het tabblad AA & PP de 'Bloom' en 'Radial Blur' op 0 te zetten. Dit voorkomt heftige effect bij het schieten.
