@@ -158,9 +158,9 @@ Tank - T90: Gepanserd rupsvoertuig met zware gun. Zware dreiging. Hoe hoger het 
 Tank - T14: Gepanserd rupsvoertuig met zware gun. Zware dreiging. Hoe hoger het nummer, hoe nieuwe de tank. Wel AT nodig om uit te schakelen!
 ///
 
-![Tank](img/2_3_uitroepen_van_contact/T_T00.jpg){ width="600" }
+![Tank](img/2_3_uitroepen_van_contact/T_T100.jpg){ width="600" }
 /// caption
-Tank - T00: Futuristisch gepanserd rupsvoertuig met zware gun. Zware dreiging. Hoe hoger het nummer, hoe nieuwe de tank. Wel AT nodig om uit te schakelen!
+Tank - T100: Futuristisch gepanserd rupsvoertuig met zware gun. Zware dreiging. Hoe hoger het nummer, hoe nieuwe de tank. Wel AT nodig om uit te schakelen!
 ///
 
 ![Anti-Air](img/2_3_uitroepen_van_contact/AA_ZU23.jpg){ width="600" }
@@ -193,7 +193,7 @@ AA - Howitzers: Gepanserde wagen met 150mm gun. Medium dreiging op korte afstand
 AA - FROG: Gepanserde rakketwerper. Lichte dreiging op korte afstand. Hele zware dreiging op lange afstand. Wel AT nodig om uit te schakelen!
 ///
 
-![Artillery](img/2_3_uitroepen_van_contact/ART_SCARAB.jpg){ width="600" }
+![Artillery](img/2_3_uitroepen_van_contact/ART_Scarab.jpg){ width="600" }
 /// caption
 AA - Scarab: Gepanserde rakketwerper. Lichte dreiging op korte afstand. Hele zware dreiging op lange afstand. Wel AT nodig om uit te schakelen!
 ///
