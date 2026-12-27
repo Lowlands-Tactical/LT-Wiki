@@ -50,11 +50,11 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | Functie                     | Standaardtoets                 | Instellocatie                                                                        |
 |---------------------------- |--------------------------------|--------------------------------------------------------------------------------------|
 | Directe communicatie        | n.v.t.                         | n.v.t.                                                                               |
-| Directe communicatie volume |(Hold) Tab + Mouse scroll       | ESC > Configure > Controls > Configure Addons > ACRE2 > Direct Speech Volume Control |
-| Radio 1 (short range)       | Caps Lock                      | ESC > Configure > Controls > Configure Addons > ACRE2 > Radio 1 transmit (PPT1)      |
-| Radio 2 (long range)        | Ctrl + Caps Lock               | ESC > Configure > Controls > Configure Addons > ACRE2 > Radio 2 transmit (PPT2)      |
-| Radio 3 (extra long range)  | Alt + Caps Lock                | ESC > Configure > Controls > Configure Addons > ACRE2 > Radio 3 transmit (PPT3)      |
-| Babel Cycle Language        | Verwijderen! Leeg laten        | ESC > Configure > Controls > Configure Addons > ACRE2 > Babel Cycle Language         |
+| Directe communicatie volume |(Hold) Tab + Mouse scroll       | ESC > Configure > Controls > Configure Addons > TRE > Direct Speech Volume Control |
+| Radio 1 (short range)       | Caps Lock                      | ESC > Configure > Controls > Configure Addons > TRE > Radio 1 transmit (PPT1)      |
+| Radio 2 (long range)        | Ctrl + Caps Lock               | ESC > Configure > Controls > Configure Addons > TRE > Radio 2 transmit (PPT2)      |
+| Radio 3 (extra long range)  | Alt + Caps Lock                | ESC > Configure > Controls > Configure Addons > TRE > Radio 3 transmit (PPT3)      |
+| Babel Cycle Language        | Verwijderen! Leeg laten        | ESC > Configure > Controls > Configure Addons > TRE > Babel Cycle Language         |
 
 ### Common
 
