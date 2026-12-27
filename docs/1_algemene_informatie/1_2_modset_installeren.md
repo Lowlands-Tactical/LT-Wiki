@@ -74,11 +74,13 @@ Voeg onze server toe om direct vanuit Stepoff te joinen. Klik op het tabblad **O
 
 ## Opstartopties
 
-Op het tabblad **Launcher Options** raden we drie opties aan. Met **No Pause** blijft Arma draaien als je Alt+Tab gebruikt. **No Splash Screen** en **Default World Empty** zorgen dat het spel sneller opstart.
+Vink op het tabblad **Launcher Options** deze drie opties aan: **No Splash Screen**, **Skip Intro** en **Default World Empty**. Ze slaan de opstartschermen, de intro en de wereld achter het hoofdmenu over, zodat het spel sneller opstart.
 
-Je kiest hier ook hoe Arma op je scherm staat: **Fullscreen**, **Borderless Window** (handig met meerdere schermen) of **Windowed Mode**. Vink je niets aan, dan blijft de instelling uit het spel gelden.
+![Launcher Options met de drie aanbevolen opties aangevinkt](img/1_2_modset_installeren/img7.png)
 
-![De opties op het tabblad Launcher Options; de vinkjes zijn een voorbeeld](img/1_2_modset_installeren/img7.png)
+De rest is eigen voorkeur. Zo kies je zelf hoe Arma op je scherm staat: **Fullscreen**, **Borderless Window** (handig met meerdere schermen) of **Windowed Mode**. Vink je niets aan, dan blijft de instelling uit het spel gelden.
+
+Met **No Pause** blijft het spel doorlopen als je Alt+Tab gebruikt. Dit werkt alleen in singleplayer; op onze server heeft het geen effect.
 
 ## Klaar om te spelen
 
