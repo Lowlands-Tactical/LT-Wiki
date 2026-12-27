@@ -3,7 +3,7 @@ layout: doc
 title: 1.3. Toetsinstellingen
 author: "Pek en R. Hoods"
 date_created: "26-08-2025"
-date_updated: "11-11-2026"
+date_updated: "27-12-2026"
 updated_by: "R.Hoods"
 ---
 # 1.3. Toetsinstellingen
@@ -35,7 +35,7 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 
 | Functie                | Standaardtoets    | Instellocatie                                                                               |
 |------------------------|-------------------|---------------------------------------------------------------------------------------------|
-| Klimmen / springen     | Ctrl + V          | ESC > Configure > Controls > Custom Controls > Use Action 1 (kan ook een ander nummer zijn) |
+| Klimmen / springen     | Ctrl + V          | ESC > Configure > Controls > Enhanced Movement Rework > All-In-One Action                   |
 
 
 ### ACE Interacties
@@ -45,7 +45,7 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | ACE Interact                | Left Windows           | ESC > Configure > Controls > Configure Addons > ACE COMMON > Interact Key         |
 | ACE Self-Interact           | Ctrl + Left Windows    | ESC > Configure > Controls > Configure Addons > ACE COMMON > Self Interaction Key |
 
-### ACRE2 Radio
+### TRE (Tactical Radio Environment)
 
 | Functie                     | Standaardtoets                 | Instellocatie                                                                        |
 |---------------------------- |--------------------------------|--------------------------------------------------------------------------------------|
@@ -127,5 +127,12 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | Zoom in                        | Shift + Ctrl + Page Up  | ESC > Configure > Controls > Configure Addons > cTab > Zoom In                             |
 | Zoom out                       | Shift + Ctrl + Page Down| ESC > Configure > Controls > Configure Addons > cTab > Zoom Out                            |
 | Switch S7 Android links/rechts | Shift + Ctrl + Home     | ESC > Configure > Controls > Configure Addons > cTab > Toggle Interface Position           |
+
+### Wapen Holsteren
+| Functie                        | Standaardtoets          | Instellocatie                                                                              |
+|--------------------------------|-------------------------|--------------------------------------------------------------------------------------------|
+| Holster Weapon (Behouden!)     | 0                       | ESC > Configure > Controls > Configure Addons > ACE Weapons > Holster Weapon               |
+| Hide Weapon                    | Verwijderen! Leeg laten | ESC > Configure > Controls > Configure Addons > WebKnight's Melee > Hide Weapon            |
+| Holster Weapon                 | Verwijderen! Leeg laten | ESC > Configure > Controls > Enhanced Movement Rework > Holster Weapon                     |
 
 Het verdere gebruik van ACE Medical (Basis EHBO), het gebruik van AT (Anti Tank) en het geavanceerd tekenen op de kaart (leiding) vind je onder de andere hoofdstukken.
