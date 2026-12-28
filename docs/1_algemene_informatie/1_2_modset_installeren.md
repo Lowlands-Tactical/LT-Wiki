@@ -3,7 +3,7 @@ layout: doc
 title: 1.2. Modset Installeren
 author: "Brainless_Ben"
 date_created: "26-08-2025"
-date_updated: "27-12-2026"
+date_updated: "29-12-2026"
 updated_by: "Pek"
 ---
 # 1.2. Modset Installeren
@@ -15,7 +15,7 @@ Bij Lowlands Tactical speel je met onze eigen modset. Die download en start je m
 
 ## Benodigdheden
 
-Je hebt Arma 3 op Steam nodig, een werkende headset en toegang tot onze Discord. Installeer ook [TeamSpeak (64-bit)](https://www.teamspeak.com/en/downloads/?product=ts3#ts3client), want daar loopt de spraak via.
+Je hebt Arma 3 op Steam nodig, een werkende headset en toegang tot onze Discord. Op Windows installeer je ook [TeamSpeak 3 (64-bit)](https://www.teamspeak.com/en/downloads/?product=ts3#ts3client), want daar loopt de spraak via. Gebruik je Linux? Dan kan Stepoff TeamSpeak zelf installeren in de Proton-prefix van Arma 3 (zie [TeamSpeak & radio-plugins](#teamspeak-radio-plugins)).
 
 Zorg daarnaast dat deze DLC's in Steam zijn geïnstalleerd: **APEX, Contact, Western Sahara, Global Mobilization** en **Expeditionary Forces**. S.O.G. Prairie Fire is optioneel, maar aanbevolen.
 
@@ -23,13 +23,29 @@ De modset is ongeveer 75 GB, dus plan wat tijd in en controleer of je genoeg sch
 
 ## Stepoff installeren
 
-Download `stepoff-windows-x86_64-setup.exe` van de [nieuwste release](https://github.com/Pekururu/Stepoff/releases/latest) en start het bestand. Je hebt versie **0.2.4** of nieuwer nodig, maar geen administratorrechten.
+### Windows
+
+Download `stepoff-windows-x86_64-setup.exe` van de [nieuwste release](https://github.com/Pekururu/Stepoff/releases/latest) en start het bestand. Je hebt versie **0.4.0** of nieuwer nodig, maar geen administratorrechten.
 
 Windows kan een SmartScreen-melding tonen, omdat de installer niet is ondertekend. Kies dan **Meer informatie > Toch uitvoeren**.
 
-Bij de eerste start zoekt Stepoff zelf je Arma 3-map. Staat er in het welkomstscherm **Arma 3 found**, dan zit je goed. Zo niet, klik dan op **Pick the Arma 3 folder** en wijs de map aan waarin `arma3_x64.exe` staat.
+Is er later een nieuwe versie van Stepoff, dan verschijnt onderin het venster een knop om met één klik bij te werken.
 
-Is er later een nieuwe versie van Stepoff, dan verschijnt onderin het venster een knop om bij te werken.
+### Linux
+
+Stepoff ondersteunt Arch / CachyOS, Ubuntu 22.04+, Debian 12+, Fedora en Flatpak Steam / Steam Deck. Zorg dat je Arma 3 eerst één keer via Steam (Proton) hebt opgestart tot het hoofdmenu en dat `protontricks` (native pakket of Flatpak) is geïnstalleerd.
+
+Installeer of update Stepoff met één commando (geen `sudo` nodig):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Pekururu/Stepoff/main/install.sh | bash
+```
+
+Liever handmatig? Download `stepoff-linux-x86_64.tar.gz` (uitpakken en `./install.sh` uitvoeren) of de portable `stepoff-linux-x86_64.AppImage` van de [nieuwste release](https://github.com/Pekururu/Stepoff/releases/latest).
+
+### Eerste start
+
+Bij de eerste start zoekt Stepoff zelf je Arma 3-map. Staat er in het welkomstscherm **Arma 3 found**, dan zit je goed. Zo niet, klik dan op **Pick the Arma 3 folder** en wijs de map aan waarin `arma3_x64.exe` staat.
 
 ## Modset downloaden via Repository
 
@@ -58,6 +74,20 @@ Een addongroep bepaalt welke mods Arma laadt. Klik op het tabblad **Addons** op 
 ![Modset toepassen](img/1_2_modset_installeren/img5.png)
 
 Links zie je misschien ook mods uit de Steam Workshop staan. Die gebruiken wij **niet**: alleen onze eigen modset werkt op onze server. Laat ze dus uit je groep.
+
+!!! tip "Groepen en mods ordenen of opschonen"
+    Je kunt addongroepen van volgorde wisselen door ze te slepen of via rechtermuisknop **Move up / Move down**. Met **Shift+klik** en **Ctrl+klik** selecteer je meerdere mods of groepen tegelijk (los van de actieve vinkjes) om ze in één keer te verwijderen met rechtermuisknop of **Delete**.
+
+## TeamSpeak & radio-plugins
+
+Op het tabblad **External Apps** regelt Stepoff je TeamSpeak 3-koppeling (op zowel Windows als Linux):
+
+- **TRE-plugin installeren & controleren:** Stepoff herkent **TRE** (en ACRE2/TFAR) automatisch in je modset. Met één klik op **Install** of **Update** zet Stepoff de juiste plugin in TeamSpeak. Is de plugin verouderd, ontbreekt hij, of botst hij met een oude ACRE2-plugin, dan krijg je direct een melding. Sluit TeamSpeak wel eerst af voordat je een plugin installeert of bijwerkt.
+- **TeamSpeak automatisch meestarten:** Vink **Start TeamSpeak with Arma** aan (onder **External Apps** of **Launcher Options**) zodat TeamSpeak vanzelf opstart wanneer je op **Start Game** klikt.
+- **Linux (Proton-prefix):** Voor TRE moet TeamSpeak in dezelfde Proton-prefix draaien als Arma 3. Klik op het tabblad **External Apps** op **Install TeamSpeak** — Stepoff installeert TeamSpeak 3.6.2 dan stil in Arma's prefix, zonder Overwolf en inclusief de controller-crashfix voor Proton. Start TeamSpeak daarna altijd via **External Apps** (of via automatisch meestarten).
+- **Stepoff-thema voor TeamSpeak (optioneel):** Onder **External Apps** of via de moersleutel rechtsboven (**Look and Feel**) kun je een bijpassend donker Stepoff-thema met iconen voor TeamSpeak 3 installeren. Het thema volgt automatisch het kleurenpalet dat je in Stepoff kiest.
+
+![External Apps met TeamSpeak 3 en de TRE-plugin](img/1_2_modset_installeren/img9.png)
 
 ## Server toevoegen (optioneel)
 
@@ -127,7 +157,7 @@ De import neemt de groep **Lowlands Tactical - Moderne** over zoals die in Arma3
 
 Doe hetzelfde voor andere modsets die je hebt geïmporteerd, zoals die voor thema-operaties.
 
-Gebruikte je nog ACRE2? Dat is vervangen door TRE. Zet ACRE2 in TeamSpeak uit en TRE aan via **Tools > Options > Addons**, anders hoor je de rest niet.
+Gebruikte je nog ACRE2? Dat is vervangen door TRE. Controleer onder het tabblad **External Apps** in Stepoff of de **TRE**-plugin is geïnstalleerd, en zet in TeamSpeak via **Tools > Options > Addons** ACRE2 uit en TRE aan — anders hoor je de rest niet.
 
 Daarna ben je [klaar om te spelen](#klaar-om-te-spelen) en heb je Arma3Sync niet meer nodig.
 

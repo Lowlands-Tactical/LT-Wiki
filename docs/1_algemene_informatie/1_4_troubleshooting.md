@@ -3,7 +3,7 @@ layout: doc
 title: 1.4. Troubleshooting
 author: "Pek"
 date_created: "26-08-2025"
-date_updated: "27-12-2026"
+date_updated: "29-12-2026"
 updated_by: "Pek"
 ---
 # 1.4. Troubleshooting
@@ -72,8 +72,9 @@ Je bent vergeten een verplichte mod in te laden.
 - Arma 3 of TeamSpeak is niet als Administrator gestart
 
 **Oplossing**
-- Sluit TeamSpeak en start Arma 3 via Stepoff met de modset aangevinkt. TRE zet de plugin dan zelf terug. Start daarna TeamSpeak
-- Start TeamSpeak en Arma 3 als Administrator
+- Sluit TeamSpeak en open het tabblad **External Apps** in Stepoff. Daar zie je direct of de **TRE**-plugin geïnstalleerd en up-to-date is (en of er nog een conflicterende ACRE2-plugin staat). Klik op **Install** of **Update** en start TeamSpeak daarna opnieuw
+- Gebruik je **Linux**? TeamSpeak moet in dezelfde Proton-prefix draaien als Arma 3. Installeer en start TeamSpeak daarom via **External Apps** in Stepoff (niet als losse native Linux-applicatie)
+- Start TeamSpeak en Arma 3 op Windows als Administrator als de koppeling nog steeds wegvalt
 - Zorg dat je de rol "Recruit" hebt in de juiste TeamSpeak channel
 - Controleer dat de plugin geactiveerd is: *Tools > Options > Addons > TRE*. Zet ACRE2 daar uit
 
