@@ -3,8 +3,8 @@ layout: doc
 title: 1.3. Toetsinstellingen
 author: "Pek en R. Hoods"
 date_created: "26-08-2025"
-date_updated: "27-12-2026"
-updated_by: "R.Hoods"
+date_updated: "29-12-2026"
+updated_by: "Pek"
 ---
 # 1.3. Toetsinstellingen
 
@@ -12,26 +12,26 @@ Het is belangrijk dat je Arma 3 met de juiste keybinds speelt. Aspiranten kunnen
 Wij raden aan om onderstaande keybinds (standaardtoetsen) te gebruiken. Zo kun je gemakkelijk geholpen worden wanneer er een storing optreedt.
 Een aantal keybinds moet gecontroleerd worden, een aantal gebind en een aantal verwijderd.
 
-## Teamspeak instellingen
+## TeamSpeak-instellingen
 
-Het heeft de voorkeur dat je op Teamspeak "Voice Activity Detection" gebruikt. Dit voorkomt extra ingewikkelde keybinds. Wanneer je teveel storend geluid op de achtergrond hebt, zul je Push-To-Talk moeten gebruiken (om niet onnodig vijanden te pullen).
-In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > Activation. Als je Push-To-Talk gebruikt, bind deze dan op Caps Lock.
+Het heeft de voorkeur dat je op TeamSpeak "Voice Activity Detection" gebruikt. Dit voorkomt extra ingewikkelde keybinds. Wanneer je te veel storend geluid op de achtergrond hebt, zul je Push-To-Talk moeten gebruiken (om niet onnodig vijanden te pullen).
+In TeamSpeak zijn deze instellingen te vinden onder Tools > Options > Capture > Activation. Als je Push-To-Talk gebruikt, bind deze dan op Caps Lock.
 
 ## Arma 3 Toetsinstellingen
 
-### Infantery Movement
+### Infantry Movement
 
 | Functie           | Standaardtoets           | Instellocatie                                                                      |
 |-------------------|--------------------------|------------------------------------------------------------------------------------|
-| Basis bewegingen  | W + A + S + D            | ESC > Configure > Controls > Infantery Movement > F/B/L/R                          |
-| Sprint            | Left Shift               | ESC > Configure > Controls > Infantery Movement > Sprint                           |
-| Combat Pace       | 2x C                     | ESC > Configure > Controls > Infantery Movement > Combat Pace Toggle               |
-| Walk              | Left Ctrl + C            | ESC > Configure > Controls > Infantery Movement > Walk/Run (Toggle)                |
-| Crouch            | X                        | ESC > Configure > Controls > Infantery Movement > Crouch/Stand Up                  |
-| Prone             | Z                        | ESC > Configure > Controls > Infantery Movement > Prone/Stand Up                   |
-| Step over         | V                        | ESC > Configure > Controls > Infantery Movement > Step over                        |
-| Lean (Left/Right) | Q / E                    | ESC > Configure > Controls > Infantery Movement > Lean Left / Right                |
-| Adjust Stance     | Left Ctrl + W/S/A/D      | ESC > Configure > Controls > Infantery Movement > Adjust Stance Up/Down/Left/Right |
+| Basis bewegingen  | W + A + S + D            | ESC > Configure > Controls > Infantry Movement > F/B/L/R                          |
+| Sprint            | Left Shift               | ESC > Configure > Controls > Infantry Movement > Sprint                           |
+| Combat Pace       | 2x C                     | ESC > Configure > Controls > Infantry Movement > Combat Pace Toggle               |
+| Walk              | Left Ctrl + C            | ESC > Configure > Controls > Infantry Movement > Walk/Run (Toggle)                |
+| Crouch            | X                        | ESC > Configure > Controls > Infantry Movement > Crouch/Stand Up                  |
+| Prone             | Z                        | ESC > Configure > Controls > Infantry Movement > Prone/Stand Up                   |
+| Step over         | V                        | ESC > Configure > Controls > Infantry Movement > Step over                        |
+| Lean (Left/Right) | Q / E                    | ESC > Configure > Controls > Infantry Movement > Lean Left / Right                |
+| Adjust Stance     | Left Ctrl + W/S/A/D      | ESC > Configure > Controls > Infantry Movement > Adjust Stance Up/Down/Left/Right |
 
 ### Enhanced Movement
 
@@ -49,14 +49,16 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 
 ### TRE (Tactical Radio Environment)
 
-| Functie                     | Standaardtoets                 | Instellocatie                                                                        |
-|---------------------------- |--------------------------------|--------------------------------------------------------------------------------------|
-| Directe communicatie        | n.v.t.                         | n.v.t.                                                                               |
-| Directe communicatie volume |(Hold) Tab + Mouse scroll       | ESC > Configure > Controls > Configure Addons > TRE > Direct Speech Volume Control |
-| Radio 1 (short range)       | Caps Lock                      | ESC > Configure > Controls > Configure Addons > TRE > Radio 1 transmit (PPT1)      |
-| Radio 2 (long range)        | Ctrl + Caps Lock               | ESC > Configure > Controls > Configure Addons > TRE > Radio 2 transmit (PPT2)      |
-| Radio 3 (extra long range)  | Alt + Caps Lock                | ESC > Configure > Controls > Configure Addons > TRE > Radio 3 transmit (PPT3)      |
-| Babel Cycle Language        | Verwijderen! Leeg laten        | ESC > Configure > Controls > Configure Addons > TRE > Babel Cycle Language         |
+Ga naar **ESC → Configure → Controls → Configure Addons → TRE**. Zoek de drie regels met **transmit** en controleer vooral de extra toets voor radio 2 en 3.
+
+| Functie | Standaardtoets | Instelling in TRE |
+| --- | --- | --- |
+| **Radio 1** · short range | ++caps-lock++ | Radio 1 transmit (PPT1) |
+| **Radio 2** · long range | ++ctrl+caps-lock++ | Radio 2 transmit (PPT2) |
+| **Radio 3** · extra long range | ++alt+caps-lock++ | Radio 3 transmit (PPT3) |
+| Directe communicatie | n.v.t. | n.v.t. |
+| Volume van directe communicatie | Houd ++tab++ ingedrukt en scrol | Direct Speech Volume Control |
+| Babel Cycle Language | Verwijder de toets en laat het veld leeg | Babel Cycle Language |
 
 ### Common
 
@@ -97,9 +99,9 @@ In Teamspeak zijn deze instellingen te vinden onder Tools > Options > Capture > 
 | Functie                 | Standaardtoets           | Instellocatie                                                                      |
 |-------------------------|--------------------------|------------------------------------------------------------------------------------|
 | Raise Weapon            | 2x Left Ctrl             | ESC > Configure > Controls > Weapons > Toggle Raise Weapon                         |
-| Swith Fire Mode         | F                        | ESC > Configure > Controls > Weapons > Next Weapon                                 |
+| Switch Fire Mode        | F                        | ESC > Configure > Controls > Weapons > Next Weapon                                 |
 | Zeroing (up/down)       | Page Up / Page Down      | ESC > Configure > Controls > Weapons > Zeroing Up / Zeroing Down                   |
-| Optic Vanila            | Ctrl + Sec. Mouse Btn.   | ESC > Configure > Controls > Weapons > Optics Mode                                 |
+| Optic Vanilla           | Ctrl + Sec. Mouse Btn.   | ESC > Configure > Controls > Weapons > Optics Mode                                 |
 | Next Optics State (CBA) | Ctrl + - [NUM]           | ESC > Configure > Controls > Configure Addons > CBA Weapons > Next Optics State    |
 
 ### ACE Throw (Granaten)
@@ -141,14 +143,14 @@ Het verdere gebruik van ACE Medical (Basis EHBO), het gebruik van AT (Anti Tank)
 
 ## Arma 3 Video instellingen
 
-Elk systeem draait natuurlijk anders. Onderstaande screenshots geven een beeld van instelingen die bij onze staf goed werkt, maar uiteraard ben je vrij om dit aan te passen.
+De screenshots tonen instellingen die bij onze staf goed werken. Pas ze aan je eigen systeem aan.
 
-Enkele adviezen:
+![General met Shadow op Low, Overall op 10000 en Object op 5000](img/1_3_toetsinstellingen/Videosettings1.png)
+/// caption
+**General** · Zet Shadow lager om je systeem te ontlasten. Speel je vaak als gunner? Kies dan bij Visibility een hoge waarde voor Overall en Object.
+///
 
-- Hoge shadows vergen veel van je systeem. We adviseren dit om lager te zetten. 
-- Als je vaak als gunner in een voertuig speelt (zoals heli), adviseren we om de Visibility Settings 'Overall' en 'Object' hoog te zetten.
-- Tot slot adviseren we onder het tabblad AA & PP de 'Bloom' en 'Radial Blur' op 0 te zetten. Dit voorkomt heftige effect bij het schieten.
-
-![Afbeelding](img/1_3_toetsinstellingen/Videosettings1.png)
-
-![Afbeelding](img/1_3_toetsinstellingen/Videosettings2.png)
+![AA & PP met Bloom en Radial Blur allebei op 0](img/1_3_toetsinstellingen/Videosettings2.png)
+/// caption
+**AA & PP** · Zet Bloom en Radial Blur op 0 om heftige effecten bij het schieten te voorkomen.
+///

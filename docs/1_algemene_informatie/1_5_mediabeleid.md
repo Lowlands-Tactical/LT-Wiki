@@ -3,14 +3,14 @@ layout: doc
 title: 1.5. Mediabeleid
 author: "Pek"
 date_created: "26-08-2025"
-date_updated: "05-04-2026"
-updated_by: "R.Hoods"
+date_updated: "29-12-2026"
+updated_by: "Pek"
 ---
 # 1.5. Mediabeleid
 
 We willen laten zien wat we als eenheid kunnen: tactisch samenspel, mooie momenten, en af en toe iets geks of spectaculairs. Via platforms als YouTube, Bluesky, TikTok en Instagram delen we beelden die de sfeer en professionaliteit van onze eenheid uitstralen. We vinden het geweldig als je zelf ook media maakt of clips deelt. Hoe meer betrokkenheid, hoe beter. Maar om te zorgen dat wat we posten ook écht past bij onze stijl, hebben we wat richtlijnen opgesteld.
 
-### Algemene afspraken
+## Algemene afspraken
 - Alles wat je aanlevert, blijft van jou. Door iets te posten geef je de eenheid toestemming om het te gebruiken voor promotie of social media.
 - Media moet passen bij de stijl en waarden van de groep. Denk bij alles: "Zou je dit aan een potentiële nieuwe speler laten zien?"
 - Geen onbewerkte sessies of ‘raw uploads’ naar het officiële kanaal.
@@ -19,46 +19,53 @@ We willen laten zien wat we als eenheid kunnen: tactisch samenspel, mooie moment
 Elke sessie krijgt op Discord een eigen **mediakanaal**. Daar kun je screenshots, clips of audiofragmenten van die sessie posten. Vanuit die kanalen wordt content verzameld en geselecteerd voor socials (YouTube Shorts en Instagram). De media-admin verwerkt dit tot posts, eventueel met minimale nabewerking.
 
 
-### YouTube
+## YouTube
 
 We maken vooral gebruik van korte video’s voor het YouTube-kanaal, maar langere edits zijn welkom – mits ze voldoen aan een aantal voorwaarden.
 
-**Aanleversysteem:**
+**Clips aanleveren**
+
 - Gebruik `Shift+F11` (Steam Replay) om korte fragmenten op te nemen.
 - Post je clip in het juiste sessiemediakanaal met een korte beschrijving.
 
-**Voor langere video's:**
+**Voor langere video's**
+
 - De video moet representatief zijn voor de sessie en de groep – vermijd het enkel uitlichten van fouten of chaos.
 - Geen footage van lobby, planning of afsluiting – tenzij essentieel voor de context.
 - Alleen bewerkte content; raw uploads zijn niet toegestaan op het officiële kanaal.
 - Als het vooral om intern gebruik of iets luchtigs gaat, post het op je **eigen kanaal** en deel het via Discord.
 
-### Instagram (Screenshots)
+## Instagram (Screenshots)
 
 We posten regelmatig mooie screenshots — strak in beeld, zonder HUD, en lekker cinematic.
+
+![Helikopter en uitstijgende spelers in een stofwolk, zonder HUD of zwevende namen](../img/foley1.jpg)
+/// caption
+**Voorbeeld van de compositie** · Je ziet de actie zonder HUD, namen of editorlijnen. Lever je eigen screenshot aan in minstens 1080p.
+///
 
 **Richtlijnen:**
 
 - Verberg de HUD.
 - Geen debugteksten, floating names of editor-elementen.
-- Min. resolutie: 1080p; liever 1440p of hoger.
+- Min. resolutie: 1080p, liever 1440p of hoger.
 - Licht bewerken (kleur, crop) is toegestaan, zolang de stijl clean blijft.
 - Screenshotmateriaal mag in het mediakanaal van de sessie gepost worden.
 
-### Curatie & Publicatie
+## Curatie & Publicatie
 
 - De media-admin selecteert wekelijks materiaal uit de sessiekanalen.
 - Content kan ter stemming worden voorgelegd via Discord.
 - Publicatie gebeurt via de officiële accounts.
 - Credits worden vermeld als je dat wilt — geef dit even aan.
 
-### Censuur & Reputatie
+## Censuur & Reputatie
 
 We zijn niet uit op creatieve beperking, maar wél voorzichtig met ons imago.  Media die ons afschildert als ongeorganiseerd, grof of uitsluitend chaotisch, werkt mogelijk tegen ons — vooral bij nieuwe leden.
 
 Soms is iets grappig met context, maar kwetsend of verkeerd opgevat zonder. Denk daar goed over na. In twijfelgevallen geldt: beter posten op je eigen kanaal dan op het officiële.
 
-### Top 5 Tips voor Goede Media
+## Top 5 Tips voor Goede Media
 
 1. **Clip meteen na het moment**  
    `Shift+F11` is je beste vriend – leg het moment vast voordat het vergeten is.

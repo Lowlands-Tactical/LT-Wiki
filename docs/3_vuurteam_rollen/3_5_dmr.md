@@ -3,12 +3,12 @@ layout: doc
 title: 3.5. Designated Marksman (DMR)
 author: "Pek"
 date_created: "20-12-2026"
-date_updated: "27-12-2026"
+date_updated: "29-12-2026"
 updated_by: "Pek"
 ---
 # 3.5. Designated Marksman (DMR)
 
-??? info
+??? info "Leerdoelen"
     In deze gids leer je over de rol van de Designated Marksman (DMR). Na het doornemen van deze gids en het behalen van de bijbehorende check-off heb je de volgende doelstellingen behaald.
 
     - De cursist kent de rol, grenzen en verantwoordelijkheden van de DMR binnen de groep.

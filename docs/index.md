@@ -3,31 +3,36 @@ layout: doc
 title: Homepagina
 author: "Pek en R. Hoods"
 date_created: "26-08-2025"
-date_updated: "06-04-2026"
-updated_by: "R.Hoods"
+date_updated: "29-12-2026"
+updated_by: "Pek"
 ---
-#  Welkom op de kennisbank!
+# Welkom bij Lowlands Tactical!
 
-In deze kennisbank vind je de informatie die nodig is om goed voorbereid deel te nemen aan de Arma 3 sessies. Deze wiki is bedoeld voor alle leden van onze community. Het is ontworpen om je te voorzien van alle benodigde informatie, van de eerste stappen tot geavanceerde rollen. De complexiteit is opbouwend. Hogere hoofdstukken verger meer ervaring en nemen toe in complexiteit.
+In deze kennisbank vind je alles voor onze Arma 3-sessies, van je eerste installatie tot de training voor een specifieke rol.
 
-Deze documentatie wordt regelmatig bijgewerkt. Gebruik het menu aan de linkerkant om te navigeren of de zoekfunctie bovenin om direct te vinden wat je zoekt.
+## Start hier
 
-De meeste hoofdstukken zijn gekoppeld aan een bijbehorende training. We verwachten dat je kennis hebt genomen van de documentatie en de bijbehorende training hebt gevolgd, voordat je het slot kiest bij een sessie. Daarmee behaal je trainings-vinkjes en zo kan iedereen erop vertrouwen dat de slot bij jou in goede handen is. Jij kan dan het positieve verschil maken als het erop aankomt. De database met trainingsvinkjes is vind je hier: [Lowlands Tactical - Database](https://1drv.ms/x/s!AsNeKjX9qHZFhGHxOqZeBxqJJwtA?e=uA6DE1).
+1. Lees de [introductie](1_algemene_informatie/1_1_introductie.md) over aanmelden, begeleiding en onze vrijdagavond.
+2. [Installeer de modset](1_algemene_informatie/1_2_modset_installeren.md) en controleer je [toetsinstellingen](1_algemene_informatie/1_3_toetsinstellingen.md).
+3. Plan de intro met je begeleider. Lukt het niet om te starten of te joinen? Kijk bij [Troubleshooting](1_algemene_informatie/1_4_troubleshooting.md).
 
-# 
+## Van aspirant naar lid
 
-<div class="grid cards" markdown>
+| Fase | Wat doe je? |
+| --- | --- |
+| **1 · Voor je eerste sessie** | Installeer de modset, stel je toetsen in en volg de verplichte intro met je begeleider. |
+| **2 · Aspirantenfase** | Speel mee met je begeleider en oefen de basisvaardigheden. Je krijgt minstens vier weken begeleiding. |
+| **3 · Evaluatie** | Na minstens vier sessies bespreken jullie of het van beide kanten klikt en of je volledig lid wilt worden. |
+| **4 · Roltraining** | Als lid kun je trainingen volgen voor specifieke rollen. Controleer vóór het slotten welke trainingsvinkjes je nodig hebt. |
 
--   **Training volgen?**
+## Welk slot mag ik kiezen?
 
-    ---
+Bekijk de voorwaarden bij de rol die je wilt spelen. Voor sommige rollen moet je eerst een training afronden. Je behaalde trainingsvinkjes vind je in de [Lowlands Tactical - Database](https://1drv.ms/x/s!AsNeKjX9qHZFhGHxOqZeBxqJJwtA?e=uA6DE1). Twijfel je over een slot of wil je een training plannen? Vraag je begeleider of een staflid op [Discord](https://discord.gg/WU9CydUm5G).
 
-    Maak een afspraak met R.Hoods (staf) als je een specifieke training wilt volgen.
+## Verder lezen
 
--   **Voor en door leden**
+- **Meespelen** · [Basisvaardigheden](2_basisvaardigheden/index.md), [vuurteamrollen](3_vuurteam_rollen/index.md) en [voertuigen](4_voertuigen/index.md)
+- **Verdiepen** · [Speciale rollen](5_speciale_rollen/index.md) en [leiding](6_leiding/index.md)
+- **Anderen op weg helpen** · [Missies maken](7_missiemakers/index.md) en [aspiranten begeleiden](8_begeleiders/index.md)
 
-    ---
-
-    Deze wiki is continu in ontwikkeling dankzij bijdragen van leden. Deel je kennis en help het team groeien!
-
-</div>
+Zie je een fout of mis je iets? Stuur een staflid op [Discord](https://discord.gg/WU9CydUm5G) de link naar de pagina, de betreffende tekst en je voorstel voor verbetering.
